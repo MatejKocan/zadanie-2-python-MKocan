@@ -1,7 +1,7 @@
 # zadanie-2-python-MKocan
-======================================================================
+
 NÁZOV PROJEKTU: Zadanie 2 - Smart technológie vo výrobe
-======================================================================
+
 
 1. POPIS
 Aplikácia v jazyku Python s grafickým rozhraním (tkinter), ktorá vygeneruje
