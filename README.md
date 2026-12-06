@@ -9,8 +9,11 @@ PROJEKT: Zadanie 2 - Smart technologie vo vyrobe
 Otvorte terminal v korenovom priecinku projektu a zadajte:
 
 py -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install --upgrade pip
+
 python -m pip install matplotlib
 
 Poznamka: Ak PowerShell zablokuje aktivaciu skriptu (Execution Policy), pouzite v aktualnom okne:
